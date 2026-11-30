@@ -6,9 +6,9 @@ permalink: /about/
 
 ![](/imgs/about.jpg){:width="100%"}
 
-<div style="background-color: #fff8c5; border: 1px solid #d4a72c; border-radius: 6px; padding: 10px 15px; margin: 20px 0; color: #4a4a4a;">
+<div class="notice">
   <strong data-i18n="about_update_label">📅 2023.08 Update:</strong>
-  <span data-i18n="about_update_text">Welcome to</span> <a href="/xiaoyangkang" style="color: #1E90FF; font-weight: bold; text-decoration: underline;" data-i18n="about_homepage_link">My Personal Homepage</a>
+  <span data-i18n="about_update_text">Welcome to</span> <a href="/xiaoyangkang" data-i18n="about_homepage_link">My Personal Homepage</a>
 </div>
 
 ****

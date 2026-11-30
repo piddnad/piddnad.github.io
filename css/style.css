@@ -15,6 +15,8 @@ html.i18n-loading body { visibility: hidden; }
   --accent:     #1e4080;
   --accent-h:   #2a55a8;
   --border:     #ddd9d0;
+  --surface:    #ffffff; /* inputs, pills: one step up from --bg */
+  --on-accent:  #ffffff; /* text on an --accent fill */
   --widget-title-size: 14px;
   --page-title-font: var(--sans);
   --h2-size: 22px;
@@ -23,6 +25,22 @@ html.i18n-loading body { visibility: hidden; }
   --serif: Georgia, "Source Han Serif SC", STSong, serif;
   --sans:  -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui,
            "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+/* 2b · Dark theme: same warm character, inverted. data-theme is set by an
+   inline script in <head> before first paint (see js/theme.js). */
+:root { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg:         #1a1917;
+  --surface:    #23211e;
+  --bg-code:    #252320;
+  --text:       #e4ded3;
+  --text-muted: #9d968c;
+  --accent:     #93b1e8;
+  --accent-h:   #b3c8f0;
+  --border:     #3a3632;
+  --on-accent:  #161a22;
 }
 
 /* 3 · Base */
@@ -184,7 +202,7 @@ a:focus { outline: auto; }
 
 #sidebar .search-form { position: relative; overflow: hidden; }
 #sidebar .search-form input {
-  background: #fff 8px 8px no-repeat url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAANCAYAAABy6%2BR8AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIGNIUk0AAG11AABzoAAA%2FN0AAINkAABw6AAA7GgAADA%2BAAAQkOTsmeoAAAESSURBVHjajNCxS9VRGMbxz71E4OwgoXPQxVEpXCI47%2BZqGP0LCoJO7UVD3QZzb3SwcHB7F3Uw3Zpd%2FAPCcJKG7Dj4u%2FK7Pwp94HDg5Xyf5z1Pr9YKImKANTzFXxzjU2ae6qhXaxURr%2FAFl9hHDy%2FwEK8z89sYVEp5gh84wMvMvGiSJ%2FEV85jNzLMR1McqfmN5BEBmnmMJFSvtpH7jdJiZv7q7Z%2BZPfMdcF6rN%2FT%2F1m2LGBkd4HhFT3dcRMY2FpskxaLNpayciHrWAGeziD7b%2BVfkithuTk8bkGa4wgWFmbrSTZOYeBvjc%2BucQj%2FEe6xHx4Taq1nrnKaW8K6XUUsrHWuvNevdRRLzFGwzvDbXAB9cDAHvhedDruuxSAAAAAElFTkSuQmCC);
+  background: var(--surface) 8px 8px no-repeat url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAANCAYAAABy6%2BR8AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIGNIUk0AAG11AABzoAAA%2FN0AAINkAABw6AAA7GgAADA%2BAAAQkOTsmeoAAAESSURBVHjajNCxS9VRGMbxz71E4OwgoXPQxVEpXCI47%2BZqGP0LCoJO7UVD3QZzb3SwcHB7F3Uw3Zpd%2FAPCcJKG7Dj4u%2FK7Pwp94HDg5Xyf5z1Pr9YKImKANTzFXxzjU2ae6qhXaxURr%2FAFl9hHDy%2FwEK8z89sYVEp5gh84wMvMvGiSJ%2FEV85jNzLMR1McqfmN5BEBmnmMJFSvtpH7jdJiZv7q7Z%2BZPfMdcF6rN%2FT%2F1m2LGBkd4HhFT3dcRMY2FpskxaLNpayciHrWAGeziD7b%2BVfkithuTk8bkGa4wgWFmbrSTZOYeBvjc%2BucQj%2FEe6xHx4Taq1nrnKaW8K6XUUsrHWuvNevdRRLzFGwzvDbXAB9cDAHvhedDruuxSAAAAAElFTkSuQmCC);
   display: block;
   width: 100%; /* the default ~20-char width overflowed the narrower sidebar and lost its right border */
   height: 32px;
@@ -556,23 +574,31 @@ table tr:nth-child(2n) { background: var(--bg-code); }
   right: 0;
   bottom: 0;
   display: flex;
-  align-items: baseline; /* line up with the nav labels' text, not their boxes */
+  align-items: center;
 }
-#header .header-nav #nav-menu { position: static; }
+#header .header-nav #nav-menu { position: static; display: flex; margin-top: 0; } /* keep the -1px bottom overlap; the 10px top margin only skewed centring */
+#header .header-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 10px;
+}
 
-#header .lang-switch {
+/* the language pill and the theme pill share one look */
+#header .lang-switch,
+#header .theme-switch {
   display: inline-flex;
   align-items: center;
-  margin-left: 10px;
   padding: 2px;
   border: 1px solid var(--border);
   border-radius: 999px;
-  background: #fff;
+  background: var(--surface);
   font-family: var(--sans);
   font-size: 12px;
   line-height: 1;
 }
-#header .lang-opt {
+#header .lang-opt,
+#header .theme-opt {
   min-width: 34px;
   padding: 5px 9px;
   border: 0;
@@ -586,9 +612,24 @@ table tr:nth-child(2n) { background: var(--bg-code); }
   cursor: pointer;
   transition: color .15s ease, background-color .15s ease;
 }
-#header .lang-opt:hover { color: var(--accent); }
-#header .lang-opt[aria-pressed="true"] { background: var(--accent); color: #fff; cursor: default; }
-#header .lang-opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#header .lang-opt:hover,
+#header .theme-opt:hover { color: var(--accent); }
+#header .lang-opt[aria-pressed="true"],
+#header .theme-opt[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); cursor: default; }
+#header .lang-opt:focus-visible,
+#header .theme-opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* theme pill: sun | moon icons, same 22px segment height as the text pill */
+#header .theme-opt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  padding: 4px 8px;
+}
+#header .theme-opt svg { width: 14px; height: 14px; }
+#header .theme-opt .icon-moon { fill: currentColor; }
+#header .theme-opt .icon-sun { fill: currentColor; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 
 /* 16 · Post page: flexbox for sticky TOC */
 @media screen and (min-width: 48em) {
@@ -904,10 +945,10 @@ i {
     font-size: 14px;
   }
 
-  /* nav centred along the bottom, language pair tucked into the top-right corner */
+  /* nav centred along the bottom; theme and language pills in the top-right corner */
   #header .header-nav { position: static; }
-  #header .header-nav #nav-menu { position: absolute; left: 0; right: 0; bottom: 0; text-align: center; }
-  #header .lang-switch {
+  #header .header-nav #nav-menu { position: absolute; left: 0; right: 0; bottom: 0; justify-content: center; }
+  #header .header-tools {
     position: absolute;
     top: 10px;
     right: 0;
@@ -936,4 +977,69 @@ body[data-lang="en"] .post .post-content {
   text-align: left;
   font-size: 17px;
   line-height: 1.7;
+}
+
+/* 21 · Notice box (about page) */
+.notice {
+  margin: 20px 0;
+  padding: 10px 15px;
+  border: 1px solid #d4a72c;
+  border-radius: 6px;
+  background: #fff8c5;
+  color: #4a4a4a;
+}
+.notice a { color: #1e90ff; font-weight: bold; text-decoration: underline; }
+
+/* 22 · Dark theme details */
+/* sidebar search: a light magnifier instead of the dark PNG */
+:root[data-theme="dark"] #sidebar .search-form input {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13' viewBox='0 0 13 13'%3E%3Ccircle cx='5.3' cy='5.3' r='4.1' fill='none' stroke='%239d968c' stroke-width='1.7'/%3E%3Cpath d='M8.4 8.4l3.6 3.6' stroke='%239d968c' stroke-width='1.9' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+/* photos and white-background figures: take the glare off */
+:root[data-theme="dark"] .post .post-content img { filter: brightness(.88); }
+:root[data-theme="dark"] .notice {
+  border-color: rgba(212, 167, 44, .45);
+  background: rgba(212, 167, 44, .10);
+  color: var(--text);
+}
+:root[data-theme="dark"] .notice a { color: var(--accent-h); }
+
+/* outside .post-content (e.g. the about page) hr keeps the browser default, which is a bright line in dark mode */
+:root[data-theme="dark"] hr { border: 0; border-top: 1px solid var(--border); }
+
+/* Valine comments: its injected stylesheet only has light colours. These
+   selectors are one level more specific than Valine's own. */
+:root[data-theme="dark"] .v,
+:root[data-theme="dark"] .v .vlist,
+:root[data-theme="dark"] .v .vinfo .vcount { color: var(--text-muted); }
+:root[data-theme="dark"] .v .vwrap { border-color: var(--border); background: var(--surface); }
+:root[data-theme="dark"] .v .vwrap .vheader .vinput { border-bottom-color: var(--border); }
+:root[data-theme="dark"] .v .vwrap .vinput,
+:root[data-theme="dark"] .v .vwrap .vedit .veditor { color: var(--text); }
+:root[data-theme="dark"] .v .vbtn,
+:root[data-theme="dark"] .v .vwrap .vcontrol .vbtn {
+  border-color: var(--border);
+  background: var(--bg-code);
+  color: var(--text);
+}
+:root[data-theme="dark"] .v .vbtn:hover,
+:root[data-theme="dark"] .v .vwrap .vcontrol .vbtn:hover { border-color: var(--accent); color: var(--accent); }
+:root[data-theme="dark"] .v .vlist .vcard .vimg { border-color: var(--border); }
+:root[data-theme="dark"] .v .vlist .vcard .vh { border-bottom-color: var(--border); }
+:root[data-theme="dark"] .v .vlist .vcard .vhead .vnick { color: var(--accent); }
+:root[data-theme="dark"] .v .vlist .vcard .vhead .vsys { background: var(--bg-code); color: var(--text-muted); }
+:root[data-theme="dark"] .v .vlist .vcard .vh .vmeta .vtime { color: var(--text-muted); }
+:root[data-theme="dark"] .v .vlist .vcard .vh .vmeta .vat { color: var(--text-muted); }
+:root[data-theme="dark"] .v .vlist .vcard .vh .vmeta .vat:hover { color: var(--accent); }
+:root[data-theme="dark"] .v .vlist .vcard .vcontent,
+:root[data-theme="dark"] .v .vlist .vcard .vcontent p { color: var(--text); }
+
+/* colours fade only while the reader switches themes (theme.js adds the class) */
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-anim,
+  html.theme-anim *,
+  html.theme-anim *::before,
+  html.theme-anim *::after {
+    transition: background-color .3s ease, color .3s ease, border-color .3s ease, fill .3s ease, filter .3s ease !important;
+  }
 }
