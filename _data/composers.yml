@@ -1,0 +1,21 @@
+# Composer names per language, used by _includes/concert_program.html.
+# Keys are what concerts_*.yml writes in `c:`; unknown keys fall back to the key itself.
+Bach:        { zh: 巴赫,     en: Bach }
+Beethoven:   { zh: 贝多芬,   en: Beethoven }
+Brahms:      { zh: 勃拉姆斯, en: Brahms }
+Chopin:      { zh: 肖邦,     en: Chopin }
+Couperin:    { zh: 库普兰,   en: Couperin }
+Debussy:     { zh: 德彪西,   en: Debussy }
+Field:       { zh: 菲尔德,   en: Field }
+Grieg:       { zh: 格里格,   en: Grieg }
+Haydn:       { zh: 海顿,     en: Haydn }
+Kreisler:    { zh: 克莱斯勒, en: Kreisler }
+Liszt:       { zh: 李斯特,   en: Liszt }
+Mendelssohn: { zh: 门德尔松, en: Mendelssohn }
+Mozart:      { zh: 莫扎特,   en: Mozart }
+Rachmaninoff: { zh: 拉赫玛尼诺夫, en: Rachmaninoff }
+Ravel:       { zh: 拉威尔,   en: Ravel }
+Saint-Saëns: { zh: 圣桑,     en: Saint-Saëns }
+Schubert:    { zh: 舒伯特,   en: Schubert }
+Schumann:    { zh: 舒曼,     en: Schumann }
+Tchaikovsky: { zh: 柴可夫斯基, en: Tchaikovsky }

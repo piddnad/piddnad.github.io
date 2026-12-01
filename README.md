@@ -71,6 +71,16 @@ python3 scripts/fix_quotes.py _posts/*.md          # dry run
 python3 scripts/fix_quotes.py --write _posts/*.md  # rewrite in place
 ```
 
+## Concert archive posts
+
+The yearly concert posts keep the programmes in data, not in the Markdown:
+
+- `_data/concerts_YYYY.yml`: date, time, venue, programme and encores, in Chinese and English (format notes at the top of the file).
+- `_data/composers.yml`: composer names in both languages.
+- `_includes/concert_index.html`, `concert_head.html`, `concert_program.html`: the overview list, each concert's heading and its programme card. Pass `data="concerts_2027"` to use another year's file.
+
+The post itself only holds photos and prose. See the comment at the top of `_drafts/classical_music_concert_archive_2026.md`.
+
 ## Notes
 
 - This repository tracks both `Gemfile` and `Gemfile.lock` for reproducible dependency resolution.

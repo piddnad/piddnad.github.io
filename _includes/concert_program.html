@@ -1,0 +1,62 @@
+{%- comment -%}
+  Printed-programme style card: program, intermission, encores, playlist link.
+  {% include concert_program.html id="260904" lang="zh" %}
+  Repeated composers are written once per run, like a concert programme.
+  encores: [] shows "待补/TBD"; encores: ~ (or no key) hides the encore section.
+  { tbd: true, zh: …, en: … } is a muted placeholder row (part of a programme still unknown).
+  Optional on any row: label (replaces the composer column, e.g. a chapter number) and
+  note: { zh, en } (a small muted line under the title; on a break row it sits under the divider).
+{%- endcomment -%}
+{%- assign dataset = include.data | default: "concerts_2026" -%}
+{%- assign c = site.data[dataset] | where: "id", include.id | first -%}
+{%- unless c %}
+<p class="programme-note">找不到场次 {{ include.id }}（检查 _data/{{ dataset }}.yml）</p>
+{%- else -%}
+{%- assign L = include.lang | default: "zh" -%}
+<div class="programme">
+<div class="programme-head"><span>{% if L == "zh" %}节目单{% else %}Programme{% endif %}</span>{% if c.playlist %}<a href="{{ c.playlist }}" target="_blank" rel="noopener">{% if L == "zh" %}网易云歌单{% else %}Playlist{% endif %} ↗</a>{% endif %}</div>
+<ol class="programme-list">
+{%- if c.program.size > 0 -%}
+{%- assign prev = "" -%}
+{%- for p in c.program -%}
+{%- if p.break %}
+<li class="programme-break">{% if L == "zh" %}中场休息{% else %}Intermission{% endif %}</li>
+{%- if p.note %}
+<li class="programme-break-note">{{ p.note[L] }}</li>
+{%- endif -%}
+{%- assign prev = "" -%}
+{%- elsif p.tbd %}
+<li><span class="composer"></span><span class="work programme-tbd">{{ p[L] }}</span></li>
+{%- assign prev = "" -%}
+{%- else -%}
+{%- assign cname = site.data.composers[p.c][L] | default: p.c %}
+<li><span class="composer">{% if p.label %}{{ p.label }}{% elsif p.c != prev %}{{ cname }}{% endif %}</span><span class="work">{{ p[L] }}{% if p.note %}<span class="work-note">{{ p.note[L] }}</span>{% endif %}</span></li>
+{%- assign prev = p.c -%}
+{%- endif -%}
+{%- endfor -%}
+{%- else %}
+<li class="programme-note-row">{{ c.program_note[L] }}</li>
+{%- endif -%}
+{%- comment -%} encores share the grid, so their titles line up with the programme above {%- endcomment -%}
+{%- if c.encores != nil -%}
+{%- assign unknown = c.encores | where_exp: "e", "e.tbd == true" | size %}
+<li class="programme-break">{% if L == "zh" %}返场{% if unknown == 0 and c.encores.size > 1 %} · {{ c.encores.size }} 首{% endif %}{% else %}Encores{% if unknown == 0 and c.encores.size > 1 %} · {{ c.encores.size }}{% endif %}{% endif %}</li>
+{%- if c.encores.size > 0 -%}
+{%- assign prev = "" -%}
+{%- for p in c.encores -%}
+{%- if p.tbd %}
+<li><span class="composer"></span><span class="work programme-tbd">{{ p[L] }}</span></li>
+{%- assign prev = "" -%}
+{%- else -%}
+{%- assign cname = site.data.composers[p.c][L] | default: p.c %}
+<li><span class="composer">{% if p.label %}{{ p.label }}{% elsif p.c != prev %}{{ cname }}{% endif %}</span><span class="work">{{ p[L] }}{% if p.note %}<span class="work-note">{{ p.note[L] }}</span>{% endif %}</span></li>
+{%- assign prev = p.c -%}
+{%- endif -%}
+{%- endfor -%}
+{%- else %}
+<li><span class="composer"></span><span class="work programme-tbd">{% if L == "zh" %}待补{% else %}TBD{% endif %}</span></li>
+{%- endif -%}
+{%- endif %}
+</ol>
+</div>
+{%- endunless %}

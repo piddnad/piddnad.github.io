@@ -1043,3 +1043,164 @@ body[data-lang="en"] .post .post-content {
     transition: background-color .3s ease, color .3s ease, border-color .3s ease, fill .3s ease, filter .3s ease !important;
   }
 }
+
+/* 23 · Concert archive: heading, programme card, index (_includes/concert_*.html) */
+.post .post-content h2.concert-title {
+  margin: 2.4em 0 .25em;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.concert-title .concert-date {
+  margin-right: .35em;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+.post .post-content .concert-sub {
+  margin: 0;
+  font-size: 15px;
+  color: var(--text);
+}
+.post .post-content .concert-meta {
+  margin: .15em 0 1.4em;
+  font-size: 13px;
+  letter-spacing: .02em;
+  color: var(--text-muted);
+}
+.concert-meta .sep { margin: 0 .5em; opacity: .6; }
+
+.programme {
+  margin: 1.8em 0 2.6em;
+  padding: 14px 20px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  text-align: left;
+}
+.programme-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.programme-head a { font-weight: 600; letter-spacing: .04em; text-transform: none; color: var(--accent); }
+.programme-head a:hover { color: var(--accent-h); }
+
+/* composer | work on a shared grid, so the work titles line up across rows */
+.post .post-content .programme-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 1.4em;
+  row-gap: .15em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.programme-list > li { display: contents; }
+.programme-list .composer { color: var(--text-muted); white-space: nowrap; }
+.programme-list .work { color: var(--text); }
+.programme-list .programme-tbd,
+.post .post-content .programme-note { color: var(--text-muted); font-style: italic; }
+.post .post-content .programme-note { margin: .3em 0; font-size: 15px; }
+
+/* intermission / encores: a centred label on a hairline, spanning both columns */
+.programme-list > li.programme-break {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: .9em;
+  margin: .55em 0 .35em;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.programme-list > li.programme-break::before,
+.programme-list > li.programme-break::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--border);
+}
+.programme-list > li.programme-note-row {
+  display: block;
+  grid-column: 1 / -1;
+  margin: .3em 0;
+  font-style: italic;
+  color: var(--text-muted);
+}
+.programme-list .work-note {
+  display: block;
+  margin-bottom: .2em;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+.programme-list > li.programme-break-note {
+  display: block;
+  grid-column: 1 / -1;
+  margin: -.35em 0 .45em;
+  font-size: 13px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* overview at the top of the post */
+.post .post-content .concert-index {
+  margin: 1em 0 2em;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border);
+}
+.concert-index li { margin: 0; border-bottom: 1px solid var(--border); }
+.post .post-content .concert-index a {
+  display: grid;
+  grid-template-columns: 3.4em 1fr auto;
+  column-gap: 1em;
+  padding: .55em .2em;
+  color: var(--text);
+  text-decoration: none;
+}
+.post .post-content .concert-index a:hover { background: var(--bg-code); text-decoration: none; }
+.concert-index .ci-date { font-variant-numeric: tabular-nums; color: var(--accent); }
+.concert-index .ci-venue { font-size: 13px; color: var(--text-muted); text-align: right; }
+
+@media screen and (max-width: 35.5em) {
+  .programme { padding: 12px 14px 10px; }
+  .post .post-content .programme-list { column-gap: 1em; font-size: 14.5px; }
+  .post .post-content .concert-index a { grid-template-columns: 3.2em 1fr; }
+  .concert-index .ci-venue { grid-column: 2; text-align: left; }
+}
+
+/* 24 · Photos: <figure class="photo"> (single) and <figure class="photo-row"> (side by side).
+   In a row each <img> gets flex-grow = width / height, so mixed portrait and landscape
+   photos come out the same height. Scoped to these classes so older posts are untouched. */
+.post .post-content figure.photo,
+.post .post-content figure.photo-row { margin: 1.4em 0 1.9em; }
+.post .post-content figure.photo img {
+  width: auto;
+  max-width: 100%;
+  max-height: 640px;
+  margin: 0 auto;
+  padding: 0;
+  border-radius: 4px;
+}
+.post .post-content .photo-row-imgs { display: flex; gap: 6px; }
+.post .post-content .photo-row-imgs img {
+  flex-basis: 0;
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border-radius: 4px;
+}
+.post .post-content figure.photo figcaption,
+.post .post-content figure.photo-row figcaption { margin-top: .6em; }

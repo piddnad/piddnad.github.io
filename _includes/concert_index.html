@@ -1,0 +1,11 @@
+{%- comment -%}
+  One-line-per-concert overview with links to each section.
+  {% include concert_index.html lang="zh" %}
+{%- endcomment -%}
+{%- assign L = include.lang | default: "zh" -%}
+<ol class="concert-index">
+{%- assign dataset = include.data | default: "concerts_2026" -%}
+{%- for c in site.data[dataset] %}
+<li><a href="#c-{{ c.id }}{% if L == 'en' %}-en{% endif %}"><span class="ci-date">{{ c.date | date: "%m.%d" }}</span><span class="ci-title">{{ c.title[L] }}</span><span class="ci-venue">{{ c.venue[L] }}</span></a></li>
+{%- endfor %}
+</ol>

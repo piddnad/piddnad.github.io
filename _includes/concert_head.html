@@ -1,0 +1,18 @@
+{%- comment -%}
+  Concert heading for the concert-archive posts.
+  {% include concert_head.html id="260904" lang="zh" %}   (data: site.data.concerts_2026)
+{%- endcomment -%}
+{%- assign dataset = include.data | default: "concerts_2026" -%}
+{%- assign c = site.data[dataset] | where: "id", include.id | first -%}
+{%- unless c %}
+<p class="programme-note">找不到场次 {{ include.id }}（检查 _data/{{ dataset }}.yml）</p>
+{%- else -%}
+{%- assign L = include.lang | default: "zh" -%}
+{%- assign wd = c.date | date: "%u" | minus: 1 -%}
+{%- assign wds = "一,二,三,四,五,六,日" | split: "," -%}
+<h2 class="concert-title" id="c-{{ c.id }}{% if L == 'en' %}-en{% endif %}"><span class="concert-date">{{ c.date | date: "%m.%d" }}</span> {{ c.title[L] }}</h2>
+{%- if c.subtitle %}
+<p class="concert-sub">{{ c.subtitle[L] }}</p>
+{%- endif %}
+<p class="concert-meta">{% if L == "zh" %}周{{ wds[wd] }}{% else %}{{ c.date | date: "%a, %b %-d" }}{% endif %}{% if c.time %} {{ c.time }}{% endif %}<span class="sep">·</span>{{ c.venue[L] }}{% if c.series %}<span class="sep">·</span>{{ c.series[L] }}{% endif %}</p>
+{%- endunless %}
