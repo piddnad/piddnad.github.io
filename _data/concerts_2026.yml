@@ -1,0 +1,217 @@
+# 2026 concert programmes, rendered by _includes/concert_head.html,
+# concert_program.html and concert_index.html (posts: the 2026 concert archive).
+#
+# program / encores items:
+#   { c: Composer, zh: 中文曲名, en: English title }   composer names come from composers.yml
+#   { break: intermission }                           "中场休息 / Intermission" divider
+#   { tbd: true, zh: …, en: … }                       muted placeholder row, for a partly known programme
+#   optional on any row: label (shown instead of the composer, e.g. a chapter number)
+#                        note: { zh: …, en: … } (small muted line under the title / under the divider)
+# program: [] with program_note shows a muted line instead (e.g. 曲目现场揭晓).
+# encores: [] shows "待补 / TBD"; encores: ~ hides the encore section (no encore, or unknown for good).
+# Optional: subtitle, series, playlist (NetEase URL → "网易云歌单 ↗" in the card header).
+# Values that contain ", " or ": " need quotes inside { … }.
+#
+# Sources (checked 2026-12-01) are noted above each entry.
+
+# 来源：国家大剧院票务 https://wticket.chncpa.org/product.html?id=10002245 （曲目标签页）
+- id: "260205"
+  date: 2026-02-05
+  time: "19:30"            # TODO: 大剧院官网场次已下架，19:30 是按晚场惯例填的
+  title:  { zh: 周善祥钢琴独奏音乐会, en: Kit Armstrong Piano Recital }
+  series: { zh: 2026 国际钢琴系列, en: 2026 International Piano Series }
+  venue:  { zh: 国家大剧院 音乐厅, en: "NCPA, Concert Hall" }
+  playlist: https://music.163.com/playlist?id=17705119209&userid=41254148
+  program:
+    - { c: Grieg,  zh: "霍尔堡组曲 Op.40", en: "Holberg Suite, Op.40" }
+    - { c: Mozart, zh: "降B大调第13号钢琴奏鸣曲 K.333", en: "Piano Sonata No.13 in B♭ major, K.333" }
+    - { c: Mozart, zh: "C小调幻想曲 K.475", en: "Fantasia in C minor, K.475" }
+    - { break: intermission }
+    - { c: Chopin, zh: "F小调夜曲 Op.55 No.1", en: "Nocturne in F minor, Op.55 No.1" }
+    - { c: Chopin, zh: "降D大调夜曲 Op.27 No.2", en: "Nocturne in D♭ major, Op.27 No.2" }
+    - { c: Chopin, zh: "升C小调圆舞曲 Op.64 No.2", en: "Waltz in C♯ minor, Op.64 No.2" }
+    - { c: Mozart, zh: "A小调回旋曲 K.511", en: "Rondo in A minor, K.511" }
+    - { c: Chopin, zh: "G小调第一叙事曲 Op.23", en: "Ballade No.1 in G minor, Op.23" }
+  encores:                 # 来源：我的记录
+    - { c: Bach,     zh: "G大调前奏曲与赋格 BWV 860", en: "Prelude and Fugue in G major, BWV 860" }
+    - { c: Couperin, zh: "神秘街垒", en: "Les Barricades mystérieuses" }
+    - { zh: 即兴演奏, en: Improvisation }
+
+# 来源：中山公园音乐堂售票页 http://www.zsyyt.org/pic_detail.asp?id=5656
+- id: "260329"
+  date: 2026-03-29
+  time: "19:30"
+  title:    { zh: 爱丽丝·纱良·奥特钢琴独奏音乐会, en: Alice Sara Ott Piano Recital }
+  subtitle: { zh: 夜曲·月光, en: Nocturnes & Moonlight }
+  venue:    { zh: 中山公园音乐堂, en: Forbidden City Concert Hall }
+  playlist: https://music.163.com/playlist?id=17794670691&userid=41254148
+  program:                 # 顺序来自我的网易云歌单 “Nocturnes”（只到 Op.109）；后面 4 首夜曲 + “月光”按售票页顺序推断；中场位置未知
+    - { c: Field, zh: "C大调第17号夜曲", en: "Nocturne No.17 in C major" }
+    - { c: Beethoven, zh: "G小调第19号钢琴奏鸣曲 Op.49 No.1", en: "Piano Sonata No.19 in G minor, Op.49 No.1" }
+    - { c: Field, zh: "降E大调第1号夜曲", en: "Nocturne No.1 in E♭ major" }
+    - { c: Field, zh: "C小调第2号夜曲", en: "Nocturne No.2 in C minor" }
+    - { c: Field, zh: "A大调第4号夜曲", en: "Nocturne No.4 in A major" }
+    - { c: Field, zh: "E大调第10号夜曲", en: "Nocturne No.10 in E major" }
+    - { c: Beethoven, zh: "E大调第30号钢琴奏鸣曲 Op.109", en: "Piano Sonata No.30 in E major, Op.109" }
+    - { c: Field, zh: "G大调第14号夜曲", en: "Nocturne No.14 in G major" }
+    - { c: Field, zh: "C大调第16号夜曲", en: "Nocturne No.16 in C major" }
+    - { c: Field, zh: "E小调第9号夜曲", en: "Nocturne No.9 in E minor" }
+    - { c: Field, zh: "E大调第12号夜曲", en: "Nocturne No.12 in E major" }
+    - { c: Beethoven, zh: "升C小调第14号钢琴奏鸣曲 Op.27 No.2 “月光”", en: "Piano Sonata No.14 in C♯ minor, Op.27 No.2 “Moonlight”" }
+  encores: ~              # 没有返场
+
+# 来源：国家大剧院票务 https://wticket.chncpa.org/product.html?id=10002274 （“具体曲目将由艺术家本人在演出现场揭晓”）；
+#       只有 04.03、04.05 两场：https://www.chncpa.org/zxdtxlm/mtsj_2993/202605/t20260521_289944.shtml
+- id: "260403"
+  date: 2026-04-03
+  time: "19:30"
+  title:  { zh: 安德拉斯·席夫钢琴独奏音乐会, en: András Schiff Piano Recital }
+  subtitle: { zh: 巴赫专场, en: All-Bach programme }
+  series: { zh: 2026 国际钢琴系列, en: 2026 International Piano Series }
+  venue:  { zh: 国家大剧院 音乐厅, en: "NCPA, Concert Hall" }
+  playlist: https://music.163.com/playlist?id=17883741158&userid=41254148
+  program:                 # 来源：我的小红书笔记（现场揭晓的曲目）
+    - { c: Bach, zh: "离别随想曲 BWV 992", en: "Capriccio on the Departure of a Beloved Brother, BWV 992" }
+    - { c: Bach, zh: "G大调第五号法国组曲 BWV 816", en: "French Suite No.5 in G major, BWV 816" }
+    - { c: Bach, zh: "D小调半音阶幻想曲与赋格 BWV 903", en: "Chromatic Fantasia and Fugue in D minor, BWV 903" }
+    - { c: Bach, zh: "意大利协奏曲 BWV 971", en: "Italian Concerto, BWV 971" }
+    - { break: intermission }
+    - { c: Bach, zh: "哥德堡变奏曲 BWV 988", en: "Goldberg Variations, BWV 988" }
+  encores:
+    - { c: Bach, zh: "C大调前奏曲与赋格 BWV 846", en: "Prelude and Fugue in C major, BWV 846" }
+    - { c: Bach, zh: "C大调第一号二部创意曲 BWV 772", en: "Two-Part Invention No.1 in C major, BWV 772" }
+    - { c: Bach, zh: "F大调第八号二部创意曲 BWV 779", en: "Two-Part Invention No.8 in F major, BWV 779" }
+
+# 来源：同上
+- id: "260405"
+  date: 2026-04-05
+  time: "19:30"
+  title:  { zh: 安德拉斯·席夫钢琴独奏音乐会, en: András Schiff Piano Recital }
+  series: { zh: 2026 国际钢琴系列, en: 2026 International Piano Series }
+  venue:  { zh: 国家大剧院 音乐厅, en: "NCPA, Concert Hall" }
+  playlist: https://music.163.com/playlist?id=17883757094&userid=41254148
+  program:                 # 来源：现场曲目单（我的小红书“图 3”）
+    - { c: Bach,      zh: "咏叹调，选自《哥德堡变奏曲》BWV 988", en: "Aria from the Goldberg Variations, BWV 988" }
+    - { c: Haydn,     zh: "G小调钢琴奏鸣曲 Hob.XVI:44", en: "Piano Sonata in G minor, Hob.XVI:44" }
+    - { c: Mozart,    zh: "降B大调第17号钢琴奏鸣曲 K.570", en: "Piano Sonata No.17 in B♭ major, K.570" }
+    - { c: Beethoven, zh: "D大调第15号钢琴奏鸣曲 Op.28 “田园”", en: "Piano Sonata No.15 in D major, Op.28 “Pastoral”" }
+    - { break: intermission }
+    - { c: Schubert,  zh: "C小调小快板 D.915", en: "Allegretto in C minor, D.915" }
+    - { c: Schubert,  zh: "降E小调钢琴小品 D.946 No.1", en: "Klavierstück in E♭ minor, D.946 No.1" }
+    - { c: Schubert,  zh: "降G大调即兴曲 D.899 No.3", en: "Impromptu in G♭ major, D.899 No.3" }
+    - { c: Schubert,  zh: "匈牙利旋律 D.817", en: "Hungarian Melody, D.817" }
+    - { c: Beethoven, zh: "E大调第30号钢琴奏鸣曲 Op.109", en: "Piano Sonata No.30 in E major, Op.109" }
+  encores:                 # 来源：我的小红书笔记
+    - { c: Beethoven,   zh: "六首钢琴小品 Op.126 No.4", en: "Bagatelle, Op.126 No.4" }
+    - { c: Schubert,    zh: "音乐瞬间 D.780 No.3", en: "Moment musical, D.780 No.3" }
+    - { c: Beethoven,   zh: "六首钢琴小品 Op.126 No.6", en: "Bagatelle, Op.126 No.6" }
+    - { c: Schubert,    zh: "即兴曲 D.935 No.2", en: "Impromptu, D.935 No.2" }
+    - { c: Chopin,      zh: "马祖卡 Op.24 No.2", en: "Mazurka, Op.24 No.2" }
+    - { c: Chopin,      zh: "马祖卡 Op.17 No.4", en: "Mazurka, Op.17 No.4" }
+    - { c: Mozart,      zh: "C大调钢琴奏鸣曲 K.545", en: "Piano Sonata in C major, K.545" }
+    - { c: Chopin,      zh: "圆舞曲 Op.34 No.2", en: "Waltz, Op.34 No.2" }
+    - { c: Mendelssohn, zh: "无词歌 Op.67 No.4 “纺织歌”", en: "Song Without Words, Op.67 No.4 “Spinning Song”" }
+    - { c: Schumann,    zh: "C大调阿拉伯风格曲 Op.18", en: "Arabeske in C major, Op.18" }
+
+# 来源：大河票务 https://www.dahepiao.com/yanchu/20260409543664.html （世纪剧院小剧场 19:30）
+- id: "260425"
+  date: 2026-04-25
+  time: "19:30"
+  title:    { zh: 《四月是你的谎言》音乐会, en: "Your Lie in April Concert" }
+  subtitle: { zh: “公生”与“薰”的钢琴小提琴唯美经典音乐集, en: "Kōsei & Kaori, piano and violin" }
+  venue:    { zh: 世纪剧院 小剧场, en: "Century Theatre, Studio Theatre" }
+  playlist: https://music.163.com/playlist?id=17826128149&userid=41254148
+  program:                 # 来源：我的记录
+    - { c: Chopin,       zh: "升C小调幻想即兴曲 Op.66", en: "Fantaisie-Impromptu in C♯ minor, Op.66" }
+    - { c: Chopin,       zh: "G小调第一叙事曲 Op.23", en: "Ballade No.1 in G minor, Op.23" }
+    - { c: Kreisler,     zh: "爱的喜悦", en: "Liebesfreud (Love's Joy)" }
+    - { c: Kreisler,     zh: "爱的悲伤", en: "Liebesleid (Love's Sorrow)" }
+    - { c: Debussy,      zh: "月光", en: "Clair de lune" }
+    - { c: Beethoven,    zh: "“月光”奏鸣曲 第三乐章", en: "“Moonlight” Sonata, III. Presto agitato" }
+    - { c: Beethoven,    zh: "A大调“克鲁采”小提琴钢琴奏鸣曲 第一乐章", en: "Violin Sonata No.9 in A major “Kreutzer”, I." }
+    - { c: Chopin,       zh: "练习曲 Op.25 No.11 “冬风”", en: "Étude Op.25 No.11 “Winter Wind”" }
+    - { c: Chopin,       zh: "练习曲 Op.10 No.3 “离别”", en: "Étude Op.10 No.3 “Tristesse”" }
+    - { c: Chopin,       zh: "练习曲 Op.25 No.5", en: "Étude Op.25 No.5" }
+    - { c: Chopin,       zh: "练习曲 Op.10 No.4 “激流”", en: "Étude Op.10 No.4 “Torrent”" }
+    - { c: Chopin,       zh: "练习曲 Op.10 No.12 “革命”", en: "Étude Op.10 No.12 “Revolutionary”" }
+    - { c: Mozart,       zh: "小星星变奏曲", en: "12 Variations on “Ah vous dirai-je, Maman”" }
+    - { c: Beethoven,    zh: "“热情”奏鸣曲 第三乐章", en: "“Appassionata” Sonata, III. Allegro ma non troppo" }
+    - { c: Saint-Saëns,  zh: "引子与回旋随想曲", en: "Introduction and Rondo Capriccioso" }
+  encores: ~              # 返场没记下来
+
+# 来源：东方演出网 https://www.df962388.com/yanchu/387580.html ；官方巡演页 https://www.thewitcher.com/pe/zh-cn/concert
+#       曲目单网上没找到；Spotify 上有歌迷按东京站整理的不完整 setlist，不一定和北京站一致
+- id: "260731"
+  date: 2026-07-31
+  time: "19:30"
+  title:    { zh: 《巫师》音乐会, en: The Witcher in Concert }
+  subtitle: { zh: 《巫师 3：狂猎》十周年巡演, en: "The Witcher 3: Wild Hunt 10th anniversary tour" }
+  venue:    { zh: 北京展览馆剧场, en: Beijing Exhibition Center Theater }
+  playlist: https://music.163.com/playlist?id=17847523439&userid=41254148
+  program:                 # 来源：我的记录
+    - { label: I,   zh: The Wild Hunt, en: The Wild Hunt }
+    - { label: II,  zh: Family Matters, en: Family Matters }
+    - { label: III, zh: The Crown of Skellige, en: The Crown of Skellige }
+    - { label: IV,  zh: The Calm Before the Storm, en: The Calm Before the Storm }
+    - { break: intermission }
+    - { label: V,   zh: The Wolven Storm, en: The Wolven Storm }
+    - { label: VI,  zh: The Wolf and the Swallow, en: The Wolf and the Swallow }
+    - { label: VII, zh: The Battle of Kaer Morhen, en: The Battle of Kaer Morhen }
+    - { label: VIII, zh: Hearts of Stone, en: Hearts of Stone }
+    - { label: IX,  zh: Blood and Wine, en: Blood and Wine }
+  encores:
+    - { zh: Lullaby of Woe, en: Lullaby of Woe }
+    - { zh: 《巫师 4》预告片, en: The Witcher IV trailer }
+
+# 来源：北京音乐厅 https://www.bjconcerthall.cn/bjyyt/yczx/202605/2b9d505a737c41aeaeb6b9fab2da45c3.shtml ；
+#       澎湃 https://www.thepaper.cn/newsDetail_forward_33840126 （巡演四站同一套曲目）
+- id: "260904"
+  date: 2026-09-04
+  time: "19:30"
+  title:    { zh: 克里斯蒂安·布莱克肖钢琴独奏音乐会, en: Christian Blackshaw Piano Recital }
+  subtitle: { zh: 乐见古典 ·「瞬息之境」, en: A Moment in Time }
+  venue:    { zh: 北京音乐厅, en: Beijing Concert Hall }
+  playlist: https://music.163.com/playlist?id=18342491153&userid=41254148
+  program:
+    - { c: Mozart,   zh: "B小调柔板 K.540", en: "Adagio in B minor, K.540" }
+    - { c: Schumann, zh: "交响练习曲 Op.13（含遗作练习曲）", en: "Études symphoniques, Op.13 (with the posthumous études)" }
+    - { break: intermission }
+    - { c: Schubert, zh: "降B大调第21号钢琴奏鸣曲 D.960", en: "Piano Sonata No.21 in B♭ major, D.960" }
+  encores:                 # 来源：我的记录
+    - { c: Schubert, zh: "音乐瞬间 D.780 No.1", en: "Moment musical, D.780 No.1" }
+    - { c: Schubert, zh: "降G大调即兴曲 D.899 No.3", en: "Impromptu in G♭ major, D.899 No.3" }
+
+# 来源：Yamaha 银座 https://retailing.jp.yamaha.com/shop/ginza/hall/event/detail?id=8937
+- id: "260927"
+  date: 2026-09-27
+  time: "14:00"
+  title:    { zh: 木米真理恵钢琴独奏会, en: Marie Kiyone Piano Recital }
+  subtitle: { zh: デビュー15周年記念 ピアノリサイタル, en: 15th anniversary of her debut }
+  venue:    { zh: 东京 银座 Yamaha Hall, en: "Yamaha Hall, Ginza, Tokyo" }
+  playlist:
+  program:
+    - { c: Schumann, zh: "C大调阿拉伯风格曲 Op.18", en: "Arabeske in C major, Op.18" }
+    - { c: Brahms,   zh: "C大调第一钢琴奏鸣曲 Op.1", en: "Piano Sonata No.1 in C major, Op.1" }
+    - { break: intermission }
+    - { c: Chopin,   zh: "B小调第一谐谑曲 Op.20", en: "Scherzo No.1 in B minor, Op.20" }
+    - { c: Chopin,   zh: "降B小调第二谐谑曲 Op.31", en: "Scherzo No.2 in B♭ minor, Op.31" }
+    - { c: Chopin,   zh: "降A大调第三叙事曲 Op.47", en: "Ballade No.3 in A♭ major, Op.47" }
+    - { c: Chopin,   zh: "F小调第四叙事曲 Op.52", en: "Ballade No.4 in F minor, Op.52" }
+  encores: ~              # 返场没记下来
+
+# 来源：国家大剧院票务 https://wticket.chncpa.org/product.html?id=10003051
+- id: "261208"
+  date: 2026-12-08
+  time: "19:30"
+  title:    { zh: 阿莱克斯·西拉西钢琴独奏音乐会, en: Alex Szilasi Piano Recital }
+  subtitle: { zh: 诗韵琴思, en: Poetic Reflections }   # TODO: 英文副标题是意译
+  venue:    { zh: 国家大剧院 音乐厅, en: "NCPA, Concert Hall" }
+  playlist:
+  program:                 # 演出前公布的曲目，演出后核对
+    - { c: Beethoven, zh: "D小调第17号钢琴奏鸣曲 Op.31 No.2 “暴风雨”", en: "Piano Sonata No.17 in D minor, Op.31 No.2 “Tempest”" }
+    - { c: Liszt,     zh: "《旅行岁月》第一年《雷雨》S.160", en: "Orage, from Années de pèlerinage I, S.160" }
+    - { c: Liszt,     zh: "第12号匈牙利狂想曲 S.244/12", en: "Hungarian Rhapsody No.12, S.244/12" }
+    - { break: intermission }
+    - { c: Chopin,    zh: "降D大调夜曲 Op.27 No.2", en: "Nocturne in D♭ major, Op.27 No.2" }
+    - { c: Chopin,    zh: "B小调第三钢琴奏鸣曲 Op.58", en: "Piano Sonata No.3 in B minor, Op.58" }
+  encores: []
