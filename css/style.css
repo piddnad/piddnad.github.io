@@ -1186,9 +1186,14 @@ body[data-lang="en"] .post .post-content {
 .post .post-content figure.photo,
 .post .post-content figure.photo-row { margin: 1.4em 0 1.9em; }
 .post .post-content figure.photo img {
-  width: auto;
-  max-width: 100%;
+  /* width 100% + height auto: the width/height attributes then only set the aspect ratio
+     (space is reserved before lazy loading); without height:auto the height attribute
+     acts as a fixed CSS height and squashes the photo. object-fit keeps a tall portrait
+     undistorted if max-height kicks in. */
+  width: 100%;
+  height: auto;
   max-height: 640px;
+  object-fit: contain;
   margin: 0 auto;
   padding: 0;
   border-radius: 4px;
