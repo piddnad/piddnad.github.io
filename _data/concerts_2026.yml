@@ -9,7 +9,8 @@
 #                        note: { zh: …, en: … } (small muted line under the title / under the divider)
 # program: [] with program_note shows a muted line instead (e.g. 曲目现场揭晓).
 # encores: [] shows "待补 / TBD"; encores: ~ hides the encore section (no encore, or unknown for good).
-# Optional: subtitle, series, playlist (NetEase URL → "网易云歌单 ↗" in the card header).
+# Optional: subtitle, series, playlist (NetEase URL → "网易云歌单 ↗" in the card header),
+#           upcoming: true (adds "即将举行 / Upcoming" to the heading).
 # Values that contain ", " or ": " need quotes inside { … }.
 #
 # Sources (checked 2026-12-01) are noted above each entry.
@@ -203,6 +204,7 @@
 - id: "261208"
   date: 2026-12-08
   time: "19:30"
+  upcoming: true           # 演出后删掉这一行，并补上 encores
   title:    { zh: 阿莱克斯·西拉西钢琴独奏音乐会, en: Alex Szilasi Piano Recital }
   subtitle: { zh: 诗韵琴思, en: Poetic Reflections }   # TODO: 英文副标题是意译
   venue:    { zh: 国家大剧院 音乐厅, en: "NCPA, Concert Hall" }
@@ -214,4 +216,4 @@
     - { break: intermission }
     - { c: Chopin,    zh: "降D大调夜曲 Op.27 No.2", en: "Nocturne in D♭ major, Op.27 No.2" }
     - { c: Chopin,    zh: "B小调第三钢琴奏鸣曲 Op.58", en: "Piano Sonata No.3 in B minor, Op.58" }
-  encores: []
+  encores: ~

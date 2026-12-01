@@ -1067,6 +1067,7 @@ body[data-lang="en"] .post .post-content {
   color: var(--text-muted);
 }
 .concert-meta .sep { margin: 0 .5em; opacity: .6; }
+.concert-meta .concert-upcoming { color: var(--accent); }
 
 .programme {
   margin: 1.8em 0 2.6em;

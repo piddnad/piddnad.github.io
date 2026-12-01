@@ -2,13 +2,13 @@
 layout: post
 title:  "2026 年的音乐会回忆"
 title_en: "My Concert Memories of 2026"
-description: ""
-description_en: ""
-# date: 发布时补上（例如 2026-12-31 22:00:00 +0800），并把文件挪到 _posts/
+description: "2026 年的音乐会记录：席夫的巴赫专场和返场 10 首的“盲盒”，四谎与《巫师》，还有银座的一场独奏会。"
+description_en: "Concerts of 2026: Schiff's all-Bach night and his ten-encore recital, Your Lie in April and The Witcher in concert, and a recital in Ginza."
+date:   2026-12-01 23:50:00 +0800
 categories: [音乐]
 tags: [Classical Music, Essay]
 toc_selectors: h2
-image:
+image: /imgs/2026concerts/cover.jpg
 ---
 
 <div data-lang-block="zh" markdown="1">
@@ -151,7 +151,7 @@ image:
 
 {% include concert_program.html id="261208" lang="zh" %}
 
-## 致谢
+<!-- ## 致谢 -->
 
 </div>
 
@@ -295,27 +295,6 @@ A wonderful concert that cured my cold and headache, and the gloom that had been
 
 {% include concert_program.html id="261208" lang="en" %}
 
-## Acknowledgments
+<!-- ## Acknowledgments -->
 
 </div>
-
-{% raw %}<!--
-写法说明
-- 演出信息和曲目在 _data/concerts_2026.yml，中英文都从那里生成；这里只写照片和正文。
-- 每场的结构（中文块里用 `lang="zh"`，英文块里用 `lang="en"`）：
-
-    {% include concert_head.html id="260904" lang="zh" %}      标题、日期、场馆
-    <figure>
-    <img src="/imgs/2026xxxx/260904.jpg" alt="布莱克肖音乐会现场">
-    <figcaption>北京音乐厅 布莱克肖音乐会现场</figcaption>
-    </figure>
-
-    ### 回声的小标题
-
-    正文……
-
-    {% include concert_program.html id="260904" lang="zh" %}   节目单卡片
-
-- 返场：在 yml 里该场的 encores 下面加 { c: 作曲家, zh: 中文曲名, en: English title }；
-  确定没有返场就写 encores: ~ ，卡片里会隐藏返场一栏。
--->{% endraw %}

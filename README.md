@@ -79,7 +79,26 @@ The yearly concert posts keep the programmes in data, not in the Markdown:
 - `_data/composers.yml`: composer names in both languages.
 - `_includes/concert_index.html`, `concert_head.html`, `concert_program.html`: the overview list, each concert's heading and its programme card. Pass `data="concerts_2027"` to use another year's file.
 
-The post itself only holds photos and prose. See the comment at the top of `_drafts/classical_music_concert_archive_2026.md`.
+The post itself only holds photos and prose (see `_posts/2026-12-01-classical_music_concert_archive_2026.md`). Each concert looks like this, with `lang="zh"` in the Chinese block and `lang="en"` in the English one:
+
+```liquid
+{% include concert_head.html id="260904" lang="zh" %}
+
+<figure class="photo">
+<img src="/imgs/2026concerts/260904.webp" alt="…" width="1600" height="1200" loading="lazy" decoding="async">
+<figcaption>…</figcaption>
+</figure>
+
+### A heading for the write-up
+
+The write-up…
+
+{% include concert_program.html id="260904" lang="zh" %}
+```
+
+- Two photos side by side: `<figure class="photo-row"><div class="photo-row-imgs">` holding two `<img>` tags, each with `style="flex-grow: <width/height>"` so they come out the same height.
+- Photos are metadata-free sRGB WebP files (1600 px, or 1400 px tall for portrait, quality 80) in `imgs/<year>concerts/`.
+- Encores: `encores: []` shows "待补 / TBD"; `encores: ~` hides the section.
 
 ## Notes
 
