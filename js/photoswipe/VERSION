@@ -1,0 +1,3 @@
+PhotoSwipe 5.4.4 (MIT) from https://registry.npmjs.org/photoswipe/-/photoswipe-5.4.4.tgz
+sha512-WNFHoKrkZNnvFFhbHL93WDkW3ifwVOXSW3w1UuZZelSmgXpIGiZSNlZJq37rR8YejqME2rHs9EhH9ZvlvFH2NA==
+Only dist/photoswipe.esm.min.js and dist/photoswipe.css are used, loaded on demand by js/gallery.js.

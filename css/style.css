@@ -1210,3 +1210,33 @@ body[data-lang="en"] .post .post-content {
 }
 .post .post-content figure.photo figcaption,
 .post .post-content figure.photo-row figcaption { margin-top: .6em; }
+
+/* 25 · Photo viewer (js/gallery.js + PhotoSwipe, loaded on first click).
+   :root raises specificity above photoswipe.css, which loads later. */
+.post .post-content img { cursor: zoom-in; }
+.post .post-content a img { cursor: pointer; }
+.post .post-content img:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+:root .pswp {
+  --pswp-bg: #12110f;
+  --pswp-placeholder-bg: #23211e;
+  font-family: var(--sans);
+}
+:root .pswp__custom-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  width: fit-content;   /* centred by margin auto; left:50% would halve the width it can use */
+  max-width: min(720px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, .45);
+  color: rgba(255, 255, 255, .88);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  pointer-events: none;
+}
+:root .pswp__custom-caption[hidden] { display: none; }
+
