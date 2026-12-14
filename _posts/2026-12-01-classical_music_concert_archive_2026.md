@@ -101,7 +101,13 @@ image: /imgs/2026concerts/cover.jpg
 <figcaption>世纪剧院 四谎音乐会现场</figcaption>
 </figure>
 
-<!-- TODO: 小标题 + 回声 -->
+### 又是一年四谎音乐会
+
+这次是和一群同事一起来听的。
+
+感觉钢琴老师的技术似乎精进了。但这次的剧场不如上次的国图艺术中心，混响效果差了些，着实有点影响听感。
+
+散场后大家一起去蓝港买了麦当劳甜筒，沿着亮马河慢悠悠地散步。一路谈天说地，中途还被路边的皮划艇小贩热情揽客。走到某座桥后拐向南行，穿过安静的使馆区，一直走到了三里屯。很惬意的一个春夜。
 
 {% include concert_program.html id="260425" lang="zh" %}
 
@@ -147,7 +153,11 @@ image: /imgs/2026concerts/cover.jpg
 
 {% include concert_head.html id="261208" lang="zh" %}
 
-<!-- TODO: 照片 + 小标题 + 回声 -->
+<!-- TODO: 照片 -->
+
+### 有了对比才知道
+
+下半场的 Op.58 不太喜欢，听的时候不禁想到：原来有了对比才知道郎朗弹的有多好~
 
 {% include concert_program.html id="261208" lang="zh" %}
 
@@ -245,7 +255,13 @@ A passing thought: Gemini said that K.570 in the first half is “one of Mozart'
 <figcaption>Century Theatre: the <em>Your Lie in April</em> concert</figcaption>
 </figure>
 
-<!-- TODO: heading + echoes -->
+### Another Year, Another *Your Lie in April*
+
+This time I went with a group of colleagues.
+
+The pianist's technique seemed to have improved. But the hall wasn't as good as last year's National Library Art Center: the reverb was weaker, and it did take something away from the sound.
+
+Afterwards we all got McDonald's cones at Blue Harbor (Solana) and strolled along the Liangma River, talking about everything under the sun, with a kayak vendor by the river trying hard to sign us up. After one of the bridges we turned south, walked through the quiet embassy district, and kept going all the way to Sanlitun. A lovely spring evening.
 
 {% include concert_program.html id="260425" lang="en" %}
 
@@ -291,7 +307,11 @@ A wonderful concert that cured my cold and headache, and the gloom that had been
 
 {% include concert_head.html id="261208" lang="en" %}
 
-<!-- TODO: photo + heading + echoes -->
+<!-- TODO: photo -->
+
+### It Took a Comparison
+
+I didn't much like the Op.58 in the second half. While listening I couldn't help thinking: it took a comparison to show me just how good Lang Lang's version is :)
 
 {% include concert_program.html id="261208" lang="en" %}
 

@@ -204,16 +204,17 @@
 - id: "261208"
   date: 2026-12-08
   time: "19:30"
-  upcoming: true           # 演出后删掉这一行，并补上 encores
   title:    { zh: 阿莱克斯·西拉西钢琴独奏音乐会, en: Alex Szilasi Piano Recital }
   subtitle: { zh: 诗韵琴思, en: Poetic Reflections }   # TODO: 英文副标题是意译
   venue:    { zh: 国家大剧院 音乐厅, en: "NCPA, Concert Hall" }
   playlist:
-  program:                 # 演出前公布的曲目，演出后核对
+  program:                 # 大剧院公布的曲目；下半场 Op.58 现场已确认
     - { c: Beethoven, zh: "D小调第17号钢琴奏鸣曲 Op.31 No.2 “暴风雨”", en: "Piano Sonata No.17 in D minor, Op.31 No.2 “Tempest”" }
     - { c: Liszt,     zh: "《旅行岁月》第一年《雷雨》S.160", en: "Orage, from Années de pèlerinage I, S.160" }
     - { c: Liszt,     zh: "第12号匈牙利狂想曲 S.244/12", en: "Hungarian Rhapsody No.12, S.244/12" }
     - { break: intermission }
     - { c: Chopin,    zh: "降D大调夜曲 Op.27 No.2", en: "Nocturne in D♭ major, Op.27 No.2" }
     - { c: Chopin,    zh: "B小调第三钢琴奏鸣曲 Op.58", en: "Piano Sonata No.3 in B minor, Op.58" }
-  encores: ~
+  encores:                 # 来源：我的记录
+    - { c: Chopin, zh: "升C小调夜曲 No.20（遗作）", en: "Nocturne No.20 in C♯ minor (posth.)" }
+    - { c: Chopin, zh: "升C小调圆舞曲 Op.64 No.2", en: "Waltz in C♯ minor, Op.64 No.2" }
