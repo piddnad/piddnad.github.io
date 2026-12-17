@@ -4,7 +4,7 @@ title:  "2026 年的音乐会回忆"
 title_en: "My Concert Memories of 2026"
 description: "2026 年的音乐会记录：席夫的巴赫专场和返场 10 首的“盲盒”，四谎与《巫师》，还有银座的一场独奏会。"
 description_en: "Concerts of 2026: Schiff's all-Bach night and his ten-encore recital, Your Lie in April and The Witcher in concert, and a recital in Ginza."
-date:   2026-12-01 23:50:00 +0800
+date:   2026-12-17 12:30:00 +0800
 categories: [音乐]
 tags: [Classical Music, Essay]
 toc_selectors: h2
@@ -118,7 +118,11 @@ image: /imgs/2026concerts/cover.jpg
 <figcaption>北京展览馆剧场 《巫师》音乐会现场</figcaption>
 </figure>
 
-<!-- TODO: 小标题 + 回声 -->
+### 我胸前的徽章震动了！
+
+《巫师 3》是我最喜欢的游戏之一，这次终于在现场听到了原声，圆满了。演出有点像室内乐的编制，熟悉的旋律一响起，经典的画面就在脑海中出现了。现场很燃。
+
+希望《巫师 4》早日能玩到！
 
 {% include concert_program.html id="260731" lang="zh" %}
 
@@ -147,13 +151,20 @@ image: /imgs/2026concerts/cover.jpg
 <figcaption>银座 Yamaha Hall：舞台与节目册</figcaption>
 </figure>
 
-<!-- TODO: 小标题 + 回声 -->
+### 阴天但惬意的东京银座
+
+又是一场异国的音乐会。抵达东京的第二天下午，在阴天的银座。曲目都很喜欢，演奏家曲毕分享了许多感想，只恨自己听不懂日语。
+
+发现日本音乐会的现场秩序极好，但台下大多是年长者，这点还挺有意思的——反观国内，听古典乐的似乎以年轻人居多。不禁感慨，古典音乐作为一门艺术，或许终究会变得越来越小众吧。
 
 {% include concert_program.html id="260927" lang="zh" %}
 
 {% include concert_head.html id="261208" lang="zh" %}
 
-<!-- TODO: 照片 -->
+<figure class="photo">
+<img src="/imgs/2026concerts/261208.webp" alt="国家大剧院 西拉西谢幕" width="1600" height="1200" loading="lazy" decoding="async">
+<figcaption>国家大剧院 西拉西谢幕</figcaption>
+</figure>
 
 ### 有了对比才知道
 
@@ -272,7 +283,11 @@ Afterwards we all got McDonald's cones at Blue Harbor (Solana) and strolled alon
 <figcaption>Beijing Exhibition Center Theater: <em>The Witcher</em> in Concert</figcaption>
 </figure>
 
-<!-- TODO: heading + echoes -->
+### My Medallion's Humming!
+
+*The Witcher 3* is one of my favourite games, and this time I finally heard its music live. A wish come true. The line-up felt a bit like a chamber ensemble, and as soon as a familiar melody started, the classic scenes came right back to mind. The atmosphere was electric.
+
+I hope I get to play *The Witcher 4* soon!
 
 {% include concert_program.html id="260731" lang="en" %}
 
@@ -301,13 +316,20 @@ A wonderful concert that cured my cold and headache, and the gloom that had been
 <figcaption>Yamaha Hall, Ginza: the stage and the programme</figcaption>
 </figure>
 
-<!-- TODO: heading + echoes -->
+### Cloudy but Cosy in Ginza, Tokyo
+
+Another concert abroad, this time on a cloudy afternoon in Ginza, my second day in Tokyo. I loved the whole programme. After playing, the pianist shared a lot of her thoughts with the audience, and I only wished I could understand Japanese.
+
+I noticed that the audience in Japan was extremely well-behaved, but most of them were older people, which I found quite interesting. Back home, classical audiences seem to be mostly young. It made me think that classical music, as an art form, may eventually become more and more niche.
 
 {% include concert_program.html id="260927" lang="en" %}
 
 {% include concert_head.html id="261208" lang="en" %}
 
-<!-- TODO: photo -->
+<figure class="photo">
+<img src="/imgs/2026concerts/261208.webp" alt="NCPA: Szilasi taking his bows" width="1600" height="1200" loading="lazy" decoding="async">
+<figcaption>NCPA: Szilasi taking his bows</figcaption>
+</figure>
 
 ### It Took a Comparison
 

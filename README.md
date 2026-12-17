@@ -79,7 +79,7 @@ The yearly concert posts keep the programmes in data, not in the Markdown:
 - `_data/composers.yml`: composer names in both languages.
 - `_includes/concert_index.html`, `concert_head.html`, `concert_program.html`: the overview list, each concert's heading and its programme card. Pass `data="concerts_2027"` to use another year's file.
 
-The post itself only holds photos and prose (see `_posts/2026-12-01-classical_music_concert_archive_2026.md`). Each concert looks like this, with `lang="zh"` in the Chinese block and `lang="en"` in the English one:
+The post itself only holds photos and prose (see `_posts/2026-12-17-classical_music_concert_archive_2026.md`). Each concert looks like this, with `lang="zh"` in the Chinese block and `lang="en"` in the English one:
 
 ```liquid
 {% include concert_head.html id="260904" lang="zh" %}

@@ -2,7 +2,7 @@
 layout: post
 title:  "2025 年的音乐会回忆 "
 title_en: "My Concert Memories of 2025"
-description_en: "A year of live classical music in Beijing (and Paris): from Schiff's Omakase to Lang Lang's magic, eleven concerts that stayed with me."
+description_en: "A year of live classical music in Beijing (and Paris): from Schiff's Omakase to Lang Lang's magic, twelve concerts that stayed with me."
 date:   2025-12-17 22:42:00 +0800
 categories: [音乐]
 tags: [Classical Music, Essay]
@@ -21,13 +21,13 @@ image: /imgs/20251217/250508.jpg
 
 首先分享今年的个人心中之最：
 
-**👑 年度最佳 (Top Favorites)**
-* **席夫钢琴独奏音乐会**：古典乐 Omakase，听觉的享受，生命中的一个美好下午。
+**👑 年度最佳 Top3**
+* **席夫钢琴独奏音乐会**：席夫的古典乐 Omakase 作为入坑现场独奏会的第一场，太完美了。生命中的一个美好下午。
 * **郎朗钢琴独奏音乐会**：谁能不爱郎总呢？技巧与感染力的巅峰，他证明了顶级现场是录音永远无法替代的。
-* **角野隼斗钢琴独奏音乐会**：治愈了高烧头痛的魔力现场。他在古典中融入了爵士与现代元素，让练习曲听出了电子乐的爽感，充满年轻的生命力。
+* **角野隼斗钢琴独奏音乐会**：治愈了头痛的魔力现场。他在古典中融入了爵士与现代元素，让练习曲听出了电子乐的爽感，充满年轻的生命力。
 
-**🌟 年度最独特 (Most Unique Experience)**
-* **巴黎 Saint-Julien-le-Pauvre 教堂音乐会**：在异国的古老教堂里，伴着烛光（脑补的）听一场非著名却温馨的演奏，这种感觉很难复刻。
+**🌟 年度最独特**
+* **巴黎 Saint-Julien-le-Pauvre 教堂音乐会**：在异国的古老教堂里，伴着烛光（脑补的）听一场非著名却温馨的演奏，这是一种很难复刻的体验。
 
 ## 2025.01.01｜席夫钢琴独奏音乐会
 
@@ -502,13 +502,13 @@ For most of the shows mentioned, I have included links to NetEase Cloud Music pl
 
 First, I'd like to share my personal favorites of the year:
 
-**👑 Top Favorites**
-* **András Schiff Piano Recital**: Classical music omakase. A beautiful afternoon I'll carry with me for a long time.
+**👑 Top 3 of the Year**
+* **András Schiff Piano Recital**: As the first live solo recital that got me hooked, Schiff's classical music omakase was just perfect. A beautiful afternoon I'll carry with me for a long time.
 * **Lang Lang Piano Recital**: Who couldn't love Lang Lang? The pinnacle of technique and stage presence: proof that a great live performance is something recordings can never replace.
-* **Hayato Sumino Piano Recital**: A concert that actually cured a fever. He weaves jazz and contemporary elements into classical music in a way that makes études feel like electronic music: all energy and youth.
+* **Hayato Sumino Piano Recital**: A magical concert that actually cured my headache. He weaves jazz and contemporary elements into classical music in a way that makes études feel like electronic music: all energy and youth.
 
 **🌟 Most Unique Experience**
-* **Paris, Église Saint-Julien-le-Pauvre**: In a centuries-old church in a foreign city, listening to a warm and intimate recital by candlelight (imagined candlelight, anyway). Not something you can easily replicate.
+* **Paris, Église Saint-Julien-le-Pauvre**: In a centuries-old church in a foreign city, listening to a warm and intimate recital by candlelight (imagined candlelight, anyway). It's an experience that's hard to replicate.
 
 ## 2025.01.01 | András Schiff Piano Recital
 
